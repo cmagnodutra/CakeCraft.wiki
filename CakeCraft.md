@@ -1,5 +1,3 @@
-# CakeCraft
-
 Plataforma Web para montagem visual e paramétrica de bolos customizados, com
 precificação volumétrica em tempo real, checkout PIX integrado ao **Asaas**,
 gestão da fila de produção em tempo real (Kanban via **Socket.io** + **Redis
