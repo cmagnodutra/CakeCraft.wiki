@@ -3,8 +3,8 @@ precificação volumétrica em tempo real, checkout PIX integrado ao **Asaas**,
 gestão da fila de produção em tempo real (Kanban via **Socket.io** + **Redis
 Pub/Sub**) e motor de fidelidade por XP.
 
-Projeto de portfólio individual da disciplina de Engenharia de Software
-(PAC VII / PAC VIII) — Católica SC.
+Projeto de portfólio individual da disciplina de Engenharia de Software 
+(PAC VIII) — Católica SC.
 
 ---
 
